@@ -44,8 +44,8 @@ fn main() {
               break;
             }
           }
+          sleep();
         }
-        sleep();
       });
     }
 

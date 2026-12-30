@@ -41,9 +41,8 @@ fn main() {
         Err(TryRecvError::Empty) => (),
         Err(TryRecvError::Disconnected) => break,
       }
+      thread::sleep(Duration::from_millis(100));
     }
-
-    thread::sleep(Duration::from_millis(100));
   });
 
   println!("Write a message");
