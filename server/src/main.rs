@@ -2,7 +2,7 @@ use std::{
   io::{ErrorKind, Read, Write},
   net::TcpListener,
   sync::mpsc,
-  thread::{self, sleep},
+  thread::{self},
 };
 
 const LOCAL: &str = "0.0.0.0:6000";
