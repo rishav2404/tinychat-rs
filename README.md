@@ -1,4 +1,4 @@
-# tinychat-rs
+# Tinychat
 
 Minimal, zero-dependency TCP broadcast chat in Rust (`std` only).
 
